@@ -1,0 +1,16 @@
+# Sistema
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+
+# Herramientas
+*.bak
+*.tmp
+.archi-backup/
+__pycache__/
+
+# Iniciativas: contienen información confidencial. Solo se versionan la plantilla y el README.
+iniciativas/*
+!iniciativas/_plantilla/
+!iniciativas/README.md

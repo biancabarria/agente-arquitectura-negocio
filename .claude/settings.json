@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File scripts/nueva-iniciativa.ps1:*)",
+      "Bash(pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/nueva-iniciativa.ps1:*)",
+      "Bash(python scripts/generar-html.py:*)",
+      "PowerShell(python scripts/generar-html.py:*)"
+    ],
+    "ask": [
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
